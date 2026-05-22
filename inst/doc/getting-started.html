@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.36">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Getting Started with snapr</title>
+<style>
+
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+width: 0.8em;
+margin: 0 0.8em 0.2em -1em;  vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+}
+pre.numberSource { margin-left: 3em; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+
+
+<style type="text/css">body {
+background-color: #fff;
+margin: 1em auto;
+max-width: 700px;
+overflow: visible;
+padding-left: 2em;
+padding-right: 2em;
+font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 14px;
+line-height: 1.35;
+}
+table {
+margin: 1em auto;
+border-width: 1px;
+border-color: #DDDDDD;
+border-style: outset;
+border-collapse: collapse;
+}
+table th {
+border-width: 2px;
+padding: 5px;
+border-style: inset;
+}
+table td {
+border-width: 1px;
+border-style: inset;
+line-height: 18px;
+padding: 5px 5px;
+}
+table, table th, table td {
+border-left-style: none;
+border-right-style: none;
+}
+table thead, table tr.even {
+background-color: #f7f7f7;
+}
+p {
+margin: 0.5em 0;
+}
+blockquote {
+background-color: #f6f6f6;
+padding: 0.25em 0.75em;
+}
+hr {
+border-style: solid;
+border: none;
+border-top: 1px solid #777;
+margin: 28px 0;
+}
+dl {
+margin-left: 0;
+}
+dl dd {
+margin-bottom: 13px;
+margin-left: 13px;
+}
+dl dt {
+font-weight: bold;
+}
+ul {
+margin-top: 0;
+}
+ul li {
+list-style: circle outside;
+}
+ul ul {
+margin-bottom: 0;
+}
+pre, code {
+background-color: #f7f7f7;
+border-radius: 3px;
+color: #333;
+white-space: pre-wrap; 
+}
+pre {
+border-radius: 3px;
+margin: 5px 0px 10px 0px;
+padding: 10px;
+}
+pre:not([class]) {
+background-color: #f7f7f7;
+}
+code {
+font-family: Consolas, Monaco, 'Courier New', monospace;
+font-size: 85%;
+}
+p > code, li > code {
+padding: 2px 0px;
+}
+div.figure {
+text-align: center;
+}
+img {
+background-color: #FFFFFF;
+padding: 2px;
+border: 1px solid #DDDDDD;
+border-radius: 3px;
+border: 1px solid #CCCCCC;
+margin: 0 5px;
+}
+h1 {
+margin-top: 0;
+font-size: 35px;
+line-height: 40px;
+}
+h2 {
+border-bottom: 4px solid #f7f7f7;
+padding-top: 10px;
+padding-bottom: 2px;
+font-size: 145%;
+}
+h3 {
+border-bottom: 2px solid #f7f7f7;
+padding-top: 10px;
+font-size: 120%;
+}
+h4 {
+border-bottom: 1px solid #f7f7f7;
+margin-left: 8px;
+font-size: 105%;
+}
+h5, h6 {
+border-bottom: 1px solid #ccc;
+font-size: 105%;
+}
+a {
+color: #0033dd;
+text-decoration: none;
+}
+a:hover {
+color: #6666ff; }
+a:visited {
+color: #800080; }
+a:visited:hover {
+color: #BB00BB; }
+a[href^="http:"] {
+text-decoration: underline; }
+a[href^="https:"] {
+text-decoration: underline; }
+</style>
+</head>
+
+<body>
+
+
+<header id="title-block-header">
+<h1 class="title">Getting Started with snapr</h1>
+
+</header>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>Snapshot testing captures the output of a function or computation and saves it to a file. On subsequent test runs, the output is compared to the saved snapshot. If the output changes, the test fails — alerting you to unexpected behaviour.</p>
+<p><code>snapr</code> builds on top of <a href="https://testthat.r-lib.org/">testthat</a>’s <code>expect_snapshot_file()</code> to provide convenient helpers for common R objects:</p>
+<ul>
+<li><code>expect_snapshot_data()</code> — for data.frames (stores as CSV for human-readable diffs)</li>
+<li><code>expect_snapshot_object()</code> — for any R object (stores as RDS, JSON, or plain text depending on the <code>writer</code> you choose)</li>
+</ul>
+<h2 id="installation">Installation</h2>
+<p>Install the development version from GitHub:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># install.packages(&quot;pak&quot;)</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>pak<span class="sc">::</span><span class="fu">pak</span>(<span class="st">&quot;d-morrison/snapr&quot;</span>)</span></code></pre></div>
+<h2 id="basic-workflow">Basic Workflow</h2>
+<p>Snapshot tests live inside <code>test_that()</code> blocks, just like any other <a href="https://testthat.r-lib.org/">testthat</a> expectation.</p>
+<h3 id="snapshot-a-data.frame">Snapshot a data.frame</h3>
+<p>Use <code>expect_snapshot_data()</code> when you want a human-readable CSV snapshot:</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(snapr)</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="fu">test_that</span>(<span class="st">&quot;iris subset is stable&quot;</span>, {</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">expect_snapshot_data</span>(iris[<span class="dv">1</span><span class="sc">:</span><span class="dv">5</span>, ], <span class="at">name =</span> <span class="st">&quot;iris_head&quot;</span>)</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div>
+<p>The first time you run this test, <code>snapr</code> creates <code>tests/testthat/_snaps/iris_head.csv</code>. On subsequent runs the data.frame is compared against that file and the test fails if anything has changed.</p>
+<h3 id="snapshot-any-r-object">Snapshot any R object</h3>
+<p>Use <code>expect_snapshot_object()</code> for objects that cannot be easily represented as a CSV. The default writer (<code>save_rds()</code>) stores the object as an <code>.rds</code> file and uses <a href="https://github.com/brodieG/diffobj">diffobj</a> to produce human-readable diffs during review:</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">test_that</span>(<span class="st">&quot;model structure is stable&quot;</span>, {</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  model <span class="ot">&lt;-</span> <span class="fu">lm</span>(mpg <span class="sc">~</span> wt, <span class="at">data =</span> mtcars)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">expect_snapshot_object</span>(model, <span class="at">name =</span> <span class="st">&quot;mpg_model&quot;</span>)</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div>
+<h2 id="choosing-a-writer">Choosing a Writer</h2>
+<p>The <code>writer</code> argument of <code>expect_snapshot_object()</code> controls the file format. <code>snapr</code> ships four built-in writers:</p>
+<table class="caption-top">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 30%">
+<col style="width: 38%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Writer</th>
+<th>Format</th>
+<th>Best for</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>save_rds()</code></td>
+<td><code>.rds</code> (binary)</td>
+<td>Any R object; rich diffs via diffobj</td>
+</tr>
+<tr class="even">
+<td><code>save_json()</code></td>
+<td><code>.json</code> (text)</td>
+<td>Lists and data that map cleanly to JSON</td>
+</tr>
+<tr class="odd">
+<td><code>save_csv()</code></td>
+<td><code>.csv</code> (text)</td>
+<td>data.frames (also used by <code>expect_snapshot_data()</code>)</td>
+</tr>
+<tr class="even">
+<td><code>save_deparse()</code></td>
+<td><code>.txt</code> (text)</td>
+<td>Simple objects; always human-readable</td>
+</tr>
+</tbody>
+</table>
+<h3 id="json-example">JSON example</h3>
+<div class="sourceCode" id="cb4"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">test_that</span>(<span class="st">&quot;config list is stable&quot;</span>, {</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  config <span class="ot">&lt;-</span> <span class="fu">list</span>(<span class="at">name =</span> <span class="st">&quot;my_app&quot;</span>, <span class="at">version =</span> <span class="st">&quot;1.0.0&quot;</span>, <span class="at">debug =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">expect_snapshot_object</span>(config, <span class="at">name =</span> <span class="st">&quot;config&quot;</span>, <span class="at">writer =</span> save_json)</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div>
+<h3 id="deparse-example">Deparse example</h3>
+<div class="sourceCode" id="cb5"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">test_that</span>(<span class="st">&quot;simple list is stable&quot;</span>, {</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">expect_snapshot_object</span>(<span class="fu">list</span>(<span class="at">x =</span> <span class="dv">1</span><span class="sc">:</span><span class="dv">3</span>), <span class="at">name =</span> <span class="st">&quot;simple&quot;</span>, <span class="at">writer =</span> save_deparse)</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div>
+<h2 id="handling-platform-differences">Handling Platform Differences</h2>
+<p>Some R objects (particularly RDS files and results from numerical algorithms) can differ across operating systems or R versions. <code>snapr</code> provides helper functions to create <em>variant</em> strings that are appended to snapshot names, keeping snapshots separate per platform:</p>
+<table class="caption-top">
+<colgroup>
+<col style="width: 27%">
+<col style="width: 41%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Function</th>
+<th>Variant string</th>
+<th>Use when…</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>system_os()</code></td>
+<td><code>&quot;linux&quot;</code>, <code>&quot;darwin&quot;</code>, <code>&quot;windows&quot;</code></td>
+<td>Output differs by OS only</td>
+</tr>
+<tr class="even">
+<td><code>darwin_variant()</code></td>
+<td><code>&quot;darwin&quot;</code> / <code>NULL</code></td>
+<td>Only macOS differs; Linux &amp; Windows share one snapshot</td>
+</tr>
+<tr class="odd">
+<td><code>platform_variant()</code></td>
+<td><code>&quot;linux-4.4&quot;</code> etc.</td>
+<td>Output differs by both OS <em>and</em> R version</td>
+</tr>
+</tbody>
+</table>
+<div class="sourceCode" id="cb6"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">test_that</span>(<span class="st">&quot;RDS snapshot is platform-safe&quot;</span>, {</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>  result <span class="ot">&lt;-</span> <span class="fu">list</span>(<span class="at">x =</span> <span class="fu">rnorm</span>(<span class="dv">3</span>))</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">expect_snapshot_object</span>(</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>    result,</span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>    <span class="at">name =</span> <span class="st">&quot;result&quot;</span>,</span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">variant =</span> <span class="fu">platform_variant</span>()</span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div>
+<p>Text-based formats (JSON, CSV, deparse) typically produce identical output across platforms and do not require a variant.</p>
+<h2 id="reviewing-snapshots">Reviewing Snapshots</h2>
+<p>When a snapshot test fails, you can interactively review the differences with:</p>
+<div class="sourceCode" id="cb7"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>testthat<span class="sc">::</span><span class="fu">snapshot_review</span>()</span></code></pre></div>
+<p>This opens a Shiny app that displays the old and new snapshots side-by-side, letting you accept or reject each change.</p>
+<p>For richer, visual diffs when reviewing RDS snapshots, install the <a href="https://github.com/d-morrison/diffviewer">d-morrison/diffviewer</a> fork of <a href="https://github.com/r-lib/diffviewer">diffviewer</a>. This fork wraps <a href="https://github.com/brodieG/diffobj">diffobj</a> to compare deserialized R objects with arbitrary structures rather than raw bytes:</p>
+<div class="sourceCode" id="cb8"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>pak<span class="sc">::</span><span class="fu">pak</span>(<span class="st">&quot;d-morrison/diffviewer&quot;</span>)</span></code></pre></div>
+<p>To accept all new snapshots at once (e.g., after an intentional change):</p>
+<div class="sourceCode" id="cb9"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>testthat<span class="sc">::</span><span class="fu">snapshot_accept</span>()</span></code></pre></div>
+<h2 id="summary">Summary</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 37%">
+<col style="width: 62%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Task</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Snapshot a data.frame</td>
+<td><code>expect_snapshot_data(x, name)</code></td>
+</tr>
+<tr class="even">
+<td>Snapshot any object (RDS)</td>
+<td><code>expect_snapshot_object(x, name)</code></td>
+</tr>
+<tr class="odd">
+<td>Snapshot as JSON</td>
+<td><code>expect_snapshot_object(x, name, writer = save_json)</code></td>
+</tr>
+<tr class="even">
+<td>Snapshot as CSV</td>
+<td><code>expect_snapshot_object(x, name, writer = save_csv)</code></td>
+</tr>
+<tr class="odd">
+<td>Snapshot as plain text</td>
+<td><code>expect_snapshot_object(x, name, writer = save_deparse)</code></td>
+</tr>
+<tr class="even">
+<td>OS-specific variant</td>
+<td><code>variant = system_os()</code></td>
+</tr>
+<tr class="odd">
+<td>macOS-only variant</td>
+<td><code>variant = darwin_variant()</code></td>
+</tr>
+<tr class="even">
+<td>OS + R-version variant</td>
+<td><code>variant = platform_variant()</code></td>
+</tr>
+<tr class="odd">
+<td>Review failing snapshots</td>
+<td><code>testthat::snapshot_review()</code></td>
+</tr>
+<tr class="even">
+<td>Accept new snapshots</td>
+<td><code>testthat::snapshot_accept()</code></td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+</body></html>
